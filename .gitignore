@@ -1,0 +1,46 @@
+# Виртуальное окружение
+venv/
+
+# Архивы
+*.zip
+
+# Python кэш
+__pycache__/
+*.pyc
+*.pyo
+
+# Секретные данные
+.env
+
+# Скомпилированные файлы
+*.so
+
+# Бинарные файлы pip
+bin/
+
+# Все dist-info папки
+*dist-info/
+
+# Библиотеки
+boto3/
+botocore/
+requests/
+urllib3/
+idna/
+jmespath/
+s3transfer/
+certifi/
+charset_normalizer/
+dateutil/
+six.py
+openpyxl/
+et_xmlfile/
+
+# Временные папки
+temp_*/
+libs/
+temp_clean/
+temp_deps/
+
+# Системные файлы Mac
+.DS_Store
