@@ -8,7 +8,7 @@
 ## Шаги
 
 ### 1. Клонируй репозиторий
-git clone https://github.com/твой-username/chat-member-bot.git
+git clone https://github.com/karlevon/chat-member-bot.git
 cd chat-member-bot
 
 ### 2. Создай виртуальное окружение
